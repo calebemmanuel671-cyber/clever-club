@@ -1,0 +1,10 @@
+{
+  "contracts": [
+    {
+      "name": "CleverClub54ce",
+      "args": {
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
